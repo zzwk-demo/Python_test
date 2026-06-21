@@ -1,0 +1,23 @@
+# Pomodoro config / stats (user-specific, don't track)
+pomodoro_config.json
+pomodoro_stats.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/
